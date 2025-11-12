@@ -2,10 +2,12 @@
 /mysqld_exporter
 /.release
 /.tarballs
-
+/mine/build/mysqld_exporter
+/mine/other
 *.tar.gz
 *.test
 *-stamp
 .idea
 *.iml
 /vendor
+/mine/build/mysqld_exporter_linux

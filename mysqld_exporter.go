@@ -89,6 +89,8 @@ var scrapers = map[collector.Scraper]bool{
 	collector.ScrapePerfFileInstances{}:                   false,
 	collector.ScrapePerfMemoryEvents{}:                    false,
 	collector.ScrapePerfReplicationGroupMembers{}:         false,
+	collector.ScrapeHasPrimary{}:                          false,
+	collector.ScrapePrimaryHostId{}:                       false,
 	collector.ScrapePerfReplicationGroupMemberStats{}:     false,
 	collector.ScrapePerfReplicationApplierStatsByWorker{}: false,
 	collector.ScrapeUserStat{}:                            false,
